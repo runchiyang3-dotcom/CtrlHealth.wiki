@@ -1,14 +1,14 @@
-# ⚖️ Ethical Considerations – Healthy Food Game
+# Ethical Considerations – Healthy Food Game
 
 ---
 
-## 🌍 Context
+## Context
 As designers of educational technology, our responsibility extends beyond functionality — to **inclusivity, privacy, and wellbeing**.  
 This section outlines our ethical reflection based on the *Ethics for Interaction Design* framework (Loke & Matthews, 2020) and [Ethics for Designers](https://www.ethicsfordesigners.com/).
 
 ---
 
-## 🔍 Ethical Reflection Summary
+## Ethical Reflection Summary
 
 | Ethical Principle | Consideration | Response / Design Decision |
 |------------------|----------------|-----------------------------|
@@ -20,7 +20,7 @@ This section outlines our ethical reflection based on the *Ethics for Interactio
 
 ---
 
-## 🧭 Ethics for Interaction Design Alignment
+## Ethics for Interaction Design Alignment
 
 | Dimension | Our Ethical Approach |
 |------------|----------------------|
@@ -33,7 +33,7 @@ This section outlines our ethical reflection based on the *Ethics for Interactio
 
 ---
 
-## 🧩 Ethical Outcomes
+## Ethical Outcomes
 By embedding ethics throughout our design:
 - The game remains **inclusive and child-safe**.  
 - It encourages **positive behaviour change** without stigma.  
@@ -43,7 +43,7 @@ This ethical reflection guided decisions about testing, data handling, and publi
 
 ---
 
-## 📚 References
+## References
 - Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design Framework.*  
 - [Ethics for Designers](https://www.ethicsfordesigners.com/)  
 - [Design for Location Framework](http://designforlocation.org/)  
