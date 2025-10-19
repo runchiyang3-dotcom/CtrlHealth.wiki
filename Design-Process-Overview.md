@@ -8,6 +8,7 @@ You’ll find how our idea emerged from research, how it evolved through iterati
 This page complements our prototype, promotional poster, trade-show webpage, and ethical disclosure.  
 It illustrates **why the prototype is designed the way it is**, what makes it **innovative**, and how we ensured it remains **responsible and inclusive** for its intended classroom context.
 
+# Design Process Overview
 ### *Learning Healthy Habits Through Movement and Play*
 
 ---
