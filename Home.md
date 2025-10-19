@@ -1,8 +1,5 @@
 ### Welcome to Healthy Food Game!!!
 
-### Poster
-https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83
-
 # Healthy Food Game – Design Process Overview
 
 This Wiki presents the full design process, ethical reflection, and evaluation behind our prototype **Healthy Food Game** — an interactive, movement-based classroom game that promotes healthy eating through play.
@@ -178,7 +175,7 @@ Healthy Food Game proves that **education can be active, inclusive, and enjoyabl
 ## References & Links
 
 - [Healthy Food Game Webpage](#)  
-- [Poster PDF](#)  
+- [Poster PDF](# https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
 - [Ethics for Designers – Resources](https://www.ethicsfordesigners.com/)  
 - Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design Framework.*  
 - [Design for Location Framework](http://designforlocation.org/)
