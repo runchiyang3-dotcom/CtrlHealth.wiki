@@ -175,7 +175,7 @@ Healthy Food Game proves that **education can be active, inclusive, and enjoyabl
 ## References & Links
 
 - [Healthy Food Game Webpage](#)  
-- [Poster PDF](# https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
+- [Poster PDF](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
 - [Ethics for Designers – Resources](https://www.ethicsfordesigners.com/)  
 - Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design Framework.*  
 - [Design for Location Framework](http://designforlocation.org/)
