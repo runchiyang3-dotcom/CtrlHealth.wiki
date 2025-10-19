@@ -1,5 +1,3 @@
-### Welcome to Healthy Food Game!!!
-
 # Healthy Food Game – Wiki Overview
 
 This Wiki presents the full design process, ethical reflection, and evaluation behind our prototype **Healthy Food Game** — an interactive, movement-based classroom game that promotes healthy eating through play.
