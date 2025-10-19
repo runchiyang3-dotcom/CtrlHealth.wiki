@@ -94,7 +94,7 @@ After receiving feedback, we decided to focus on **embodied learning** — desig
 **Resulting Concept:**  
 A **camera-tracked interactive game** where children physically move to catch falling healthy foods — blending **exercise and learning** in a playful classroom context.
 
-🖼️ *[Insert concept sketches or storyboard image]*
+🖼️ Story Board.jpg
 
 ---
 
