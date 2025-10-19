@@ -11,7 +11,7 @@ It illustrates **why the prototype is designed the way it is**, what makes it **
 ### *Learning Healthy Habits Through Movement and Play*
 
 ---
-
+# Design Process Overview
 ## Project Context
 **Healthy Food Game** is an interactive classroom game that encourages children to learn about healthy eating and physical activity through movement and play.  
 It responds to the rise of childhood obesity by transforming health education into a fun, inclusive, and collaborative experience.
