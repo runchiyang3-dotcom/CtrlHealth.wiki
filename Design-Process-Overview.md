@@ -68,7 +68,7 @@ As direct testing with children wasn’t ethically permissible, we evaluated wit
 
 | Method | Participants | Key Findings |
 |---------|---------------|---------------|
-| Observation + Interviews | 3 preschool teachers | Positive engagement, suitable classroom tool |
+| Observation + Interviews | 5 preschool teachers | Positive engagement, suitable classroom tool |
 | Prototype Testing | In simulated classroom setup | Needed clearer visuals and timing cues |
 
 **Feedback Themes**
