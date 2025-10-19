@@ -14,19 +14,19 @@ It illustrates **why the prototype is designed the way it is**, what makes it **
 
 ---
 
-## 🎯 Project Context
+## Project Context
 **Healthy Food Game** is an interactive classroom game that encourages children to learn about healthy eating and physical activity through movement and play.  
 It responds to the rise of childhood obesity by transforming health education into a fun, inclusive, and collaborative experience.
 
 ---
 
-## 🧠 Problem Space
+## Problem Space
 Children, families, and schools want to build healthy lifestyles, but existing programs—apps, diet plans, or short-term interventions—often fail because they are **too repetitive, short-lived, or unmotivating**.  
 Our design challenge was to create an experience that is **active, engaging, and inclusive**, while sustaining children’s motivation to learn.
 
 ---
 
-## 💡 Design Goals
+## Design Goals
 - Promote **learning through movement** rather than static lessons.  
 - Make health education **inclusive** and **free of stigma**.  
 - Encourage **teamwork and collaboration** in classrooms.  
@@ -34,7 +34,7 @@ Our design challenge was to create an experience that is **active, engaging, and
 
 ---
 
-## 🧩 Design Process
+## Design Process
 Our approach followed iterative human-centered design and the [Design for Location framework](http://designforlocation.org/).
 
 ### **1. Research & Insights**
@@ -80,7 +80,7 @@ As direct testing with children wasn’t ethically permissible, we evaluated wit
 
 ---
 
-## 🧱 Prototype Features
+## Prototype Features
 - **Menu:** Start / Leaderboard / Settings  
 - **Gameplay:** Camera-based movement catching healthy foods  
 - **Scoring:** Reward healthy choices, penalise unhealthy ones  
@@ -89,7 +89,7 @@ As direct testing with children wasn’t ethically permissible, we evaluated wit
 
 ---
 
-## 🔁 Outcome
+## Outcome
 The final prototype successfully combines:
 - **Education + Play**
 - **Exercise + Fun**
