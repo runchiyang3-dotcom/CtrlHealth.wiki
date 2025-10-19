@@ -205,7 +205,7 @@ Through **two major user testing phases** and iterative refinement, the design e
 
 | Focus | Outcome |
 |--------|----------|
-| **User-Centred Design** | Two user tests guided all iterations. |
+| **User-Centred Design** | Eight user tests guided all iterations. |
 | **Motivation & Engagement** | Movement and social play sustain attention. |
 | **Educational Value** | Reinforces healthy eating knowledge. |
 | **Inclusivity** | Avoids stigma and fits diverse classroom contexts. |
