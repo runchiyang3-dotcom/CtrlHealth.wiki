@@ -160,7 +160,8 @@ Following the low-fi test and first tutor review (second presentation), we refin
 The prototype evolved from a single-player interaction to a **collaborative learning system**.  
 We also refined educational content to ensure a **positive, non-judgmental message**.
 
-🖼️ *[Insert updated UI screenshots]*
+**Evidence:**
+- [Framework of Design](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/framework%20of%20design%20thinking.jpg)
 
 ---
 
