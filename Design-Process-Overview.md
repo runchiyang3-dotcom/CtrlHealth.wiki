@@ -15,177 +15,189 @@ It illustrates **why the prototype is designed the way it is**, what makes it **
 
 ## Project Context
 
-**Healthy Food Game** is an interactive classroom prototype designed to teach children about **healthy eating and physical activity** through **movement-based play**.  
-Our goal was to address the rising rates of childhood obesity by transforming traditional, passive health education into a **fun, collaborative, and inclusive learning experience**.
+**Healthy Food Game** is an interactive classroom prototype designed to help children learn about **healthy eating and physical activity** through **movement-based play**.  
+The project originated from a broader challenge — to design an interactive system that addresses **childhood obesity** while promoting **positive health behaviours** in a socially engaging way.
 
-The design applies the *Design for Location* framework by embedding play **within the classroom environment** — considering space, movement, and social interaction as integral to learning.  
-Rather than using a private, screen-based experience, our design supports **collective, co-located play**, making classrooms active and engaging.
+Our aim was to explore how technology can support **human-to-human interaction**, not replace it.  
+By following the *Design for Location* framework, we focused on how the game would fit into real classroom contexts — emphasising **social interaction, physical space, and shared experience**.
 
 ---
 
 ## Problem Space
 
-Childhood obesity affects children’s health, confidence, and social wellbeing.  
-While families and schools strive to encourage healthy behaviours, most programs fail to sustain motivation.
+Childhood obesity is a growing global concern affecting children’s physical, emotional, and social wellbeing.  
+Through early research, we identified that while many families and schools want to promote healthier lifestyles, most interventions fail to achieve long-term engagement.
 
 | Challenge | Description |
 |------------|-------------|
-| **Short-term impact** | Health initiatives rarely last long enough to form lasting habits. |
-| **Low motivation** | Apps and structured programs lose children’s interest quickly. |
-| **Complex causes** | Families struggle to connect cause and effect in obesity. |
-| **Social stigma** | Discussing “obesity” can unintentionally shame or exclude children. |
+| **Short-term programs** | Existing health apps or diet plans often fail to maintain motivation. |
+| **Low engagement** | Many solutions are passive or screen-based, losing children’s interest. |
+| **Complex causes** | Obesity arises from a mix of social, behavioural, and environmental factors. |
+| **Social stigma** | Focusing directly on “obesity” can cause discomfort or shame in children. |
 
-**Insight:** Education should feel like *play*, not instruction.  
-Children learn best when moving, collaborating, and celebrating success together.
+**Insight:**  
+To make an impact, health learning needs to be **active, social, and fun** — empowering rather than shaming.
 
 ---
 
 ## Design Goals
 
-- Promote **learning through movement** and play.  
-- Create an **inclusive** experience that avoids negative body-related messaging.  
-- Support **teamwork** and shared achievement.  
-- Align with **classroom routines** — quick sessions, easy setup, teacher-friendly.  
-- Encourage **sustainable engagement** through fun, not obligation.
+- Make health learning **interactive and movement-based**, not sedentary.  
+- Create an **inclusive experience** without negative body or weight messaging.  
+- Encourage **teamwork and shared success** instead of competition.  
+- Support **teachers** with a simple, classroom-friendly tool.  
+- Sustain **motivation and enjoyment** through play.
 
 ---
 
-## Design Process (Iterative Overview)
+## Design Process Overview
 
-Our process followed **human-centred and iterative design**, guided by *Design for Location* principles — designing for **people, place, and purpose**.
+Our process followed an **iterative, human-centred design approach** inspired by *Design for Location*, focusing on **context (classroom)**, **interaction (collaborative play)**, and **engagement (movement + learning)**.
 
 ---
 
-### **Phase 1 – Research & Context Mapping**
+### **Phase 1 – Initial Concept & Early Direction (Weeks 1–3)**
 
-**Objective:** Understand how children learn health behaviours and why programs fail.
+**Initial Idea:**  
+Our first concept aimed to create a **social website** where users could:
+- Log exercise time,
+- Track goals,
+- Encourage each other online through shared progress.
 
-**Methods:**
-- Literature review on childhood obesity and behavioural interventions.
-- Benchmarking of digital health tools and classroom games.
-- Informal teacher interviews to explore classroom engagement challenges.
+This idea was based on early research highlighting **social influence and peer motivation** in combating obesity.  
+We envisioned a platform that “connects people” to encourage healthier habits.
+
+**Feedback:**  
+During our **first presentation**, tutors and peers highlighted a critical issue:  
+> The concept focused too heavily on **online data sharing** and **not enough on direct human interaction**.
+
+It didn’t align with the course’s *interaction design* emphasis — there was **no embodied or in-person engagement**.
+
+**Reflection:**  
+We recognised that we needed to **move away from a static web platform** and toward something that **encourages real-world interaction**.  
+This pivot became a defining moment for our project direction.
+
+🖼️ *[Insert screenshot of early website mock-up or research board]*
+
+---
+
+### **Phase 2 – Pivot to Physical Interaction (Weeks 4–5)**
+
+**Redefining the Concept:**  
+After receiving feedback, we decided to focus on **embodied learning** — designing a **movement-based game** that teaches health through physical activity.
+
+**Research Activities:**
+- Conducted additional literature review on **gamified physical education**.
+- Analysed classroom constraints (space, movement safety, group activity limits).
+- Identified **camera-based interaction** as a feasible technology for play.
+
+**Resulting Concept:**  
+A **camera-tracked interactive game** where children physically move to catch falling healthy foods — blending **exercise and learning** in a playful classroom context.
+
+🖼️ *[Insert concept sketches or storyboard image]*
+
+---
+
+### **Phase 3 – User Testing 1: Early Direction Validation**
+
+**Purpose:**  
+Before building the full prototype, we needed to validate our **new direction** with potential users (teachers).
+
+**Participants:**  
+5 early-childhood teachers.
+
+**Method:**  
+Survey and short discussion about:
+- Engagement potential in classroom settings.
+- Preferred activity duration and group size.
+- Thoughts on visual simplicity and health messaging.
 
 **Findings:**
-- Active, cooperative tasks enhance learning retention.  
-- Motivation drops when activities feel competitive or rule-heavy.  
-- Teachers value games that integrate naturally into short class sessions.
+| Feedback | Design Decision |
+|-----------|----------------|
+| Prefer physical classroom interaction to online participation. | Reinforced our shift to camera-based design. |
+| Keep visuals bright, simple, and inclusive. | Adopted child-friendly graphics. |
+| Avoid negative health framing. | Focused messaging on “healthy choices”, not “obesity”. |
+| Recommended short rounds (2–3 min) to hold attention. | Designed time-limited game sessions. |
 
 **Reflection:**  
-We concluded that success depends on **social learning in shared spaces**. The classroom environment offered the best “location” to anchor our design.
+This early validation confirmed our pivot was on the right track — we now had a **clear user-backed direction**.
 
 ---
 
-### **Phase 2 – Ideation & Concept Development**
+### **Phase 4 – Low-Fidelity Prototype**
 
-**Goal:** Combine learning, fun, and movement.
-
-**Activities:**
-- Brainstormed multiple ideas (wearables, digital dashboards, camera-based games).  
-- Selected the **camera-based food catching game** for its accessibility and physical engagement.  
-
-**Concept Summary:**  
-Players move in front of a camera to “catch” falling healthy foods while avoiding unhealthy ones — learning nutrition concepts through motion.
-
-🖼️ *[Insert sketches or storyboards here]*
-
-**Reflection:**  
-The idea was appealing for its **simplicity**, **low cost**, and ability to **engage groups of children simultaneously**.
-
----
-
-### **Phase 3 – Low-Fidelity Prototype**
-
-**Goal:** Build a simple, playable proof of concept and gather early feedback.
+We developed a **basic proof of concept** using a webcam and simplified graphics to simulate catching food items.
 
 **Prototype Features:**
-- Basic movement detection using a webcam.  
-- Falling food animations (healthy vs unhealthy).  
-- Scoring system (+ for healthy, – for unhealthy).  
-- Simple text interface and timer.
+- Webcam detects user movement.  
+- Food items fall from top of the screen.  
+- Players gain or lose points depending on food type.  
+- Single-player mode, 1-minute session.  
 
-🖼️ *[Insert early prototype screenshot]*
+🖼️ *[Insert screenshot of early prototype]*
+
+**Observation:**  
+While the mechanics worked, the experience felt **too individual** and **lacked collaborative learning**.
 
 ---
 
-### **User Testing 1 – Low-Fidelity Prototype Evaluation**
+### **Phase 5 – Iteration & Concept Refinement**
 
-**Purpose:** Guide project direction and refine design priorities.
+Following the low-fi test and first tutor review (second presentation), we refined the prototype into a **social classroom experience**.
+
+**Changes Made:**
+- Added **group-based gameplay** (multiple players move together).  
+- Introduced **post-game nutrition tips** for reflection.  
+- Added **menu screen**, **leaderboard**, and **volume control**.  
+- Implemented **save record** and **home/exit shortcuts**.  
+
+**Reflection:**  
+The prototype evolved from a single-player interaction to a **collaborative learning system**.  
+We also refined educational content to ensure a **positive, non-judgmental message**.
+
+🖼️ *[Insert updated UI screenshots]*
+
+---
+
+### **Phase 6 – User Testing 2: Final Prototype Evaluation**
 
 **Participants:**  
-3 early-childhood teachers (acting as proxies for children).
+3 preschool teachers and 1 assistant educator.
 
 **Method:**  
-Playtesting and semi-structured interviews (observation of usability + verbal feedback).
+Observation during playtest + interview feedback.  
+Testing focused on **usability**, **motivation**, and **educational clarity**.
 
-**Key Findings:**
-| Insight | Impact on Design |
-|----------|-----------------|
-| Children would enjoy physical activity but need clear visual cues. | Improved food graphics and added colour contrast. |
-| Social play is more motivating than solo play. | Planned team-based movement for later iterations. |
-| Game needs a short, looped structure to fit classroom schedules. | Designed 1–2 minute rounds. |
-| Reinforcement of learning was missing. | Added post-game nutrition tips screen. |
+**Findings:**
+| Theme | Feedback | Response |
+|--------|-----------|----------|
+| Engagement | Children will enjoy the physical play. | Kept camera-based controls and vibrant animations. |
+| Learning | Nutrition tips are clear and age-appropriate. | Expanded content set and icons. |
+| Teamwork | Group coordination is valuable but challenging. | Added countdown + collective visual cues. |
+| Interface | Menu and navigation are intuitive. | Minor text size adjustments. |
 
 **Reflection:**  
-This phase shaped our core vision — an **inclusive, collaborative classroom game** focused on physical play and quick learning feedback.
+This second testing confirmed that **Healthy Food Game** is engaging, suitable for classrooms, and aligns with teachers’ learning goals.
+
+🖼️ *[Insert photo or annotated screenshot of testing]*
 
 ---
 
-### **Phase 4 – Iteration & Refinement**
+### **Phase 7 – Final Implementation**
 
-Using feedback from the first test, we implemented major upgrades:
+**Final Prototype Includes:**
+- Start Menu with settings and leaderboard.  
+- Real-time camera detection for movement.  
+- Scoring logic with healthy/unhealthy feedback.  
+- End screen with save or skip record.  
+- Educational “Healthy Tips” page.  
+- Return buttons and shortcuts (🏠, L, ESC).
 
-- **Group-based gameplay:** Multiple players move together; collective success depends on coordination.  
-- **Menu system:** Start / Settings / Leaderboard.  
-- **Save function:** Players can save their scores after each round.  
-- **Educational Tips:** Added post-game screen with nutrition advice.  
-- **Audio & volume controls:** Accessible and adjustable for classrooms.  
-- **Leaderboard:** Encourages replay and cooperative competition.
-
-🖼️ *[Insert updated UI screenshots – menu, gameplay, tips]*
-
-**Reflection:**  
-We successfully transitioned from a **functional prototype** to a **motivational learning experience** grounded in collaboration and repetition.
-
----
-
-### **User Testing 2 – Final Prototype Evaluation**
-
-**Purpose:** Assess usability, educational value, and classroom feasibility of the finished prototype.
-
-**Participants:**  
-2 preschool teachers and 1 assistant educator.
-
-**Method:**  
-Observation and feedback during a live demonstration session.
-
-**Key Findings:**
-| Theme | Teacher Feedback | Design Response |
-|--------|------------------|-----------------|
-| **Engagement** | Movement and visuals sustain attention. | Keep dynamic pace and colour scheme. |
-| **Learning Value** | Tips screen effectively reinforces content. | Added more variety of facts and icons. |
-| **Teamwork** | Children will need coordination help initially. | Added clearer visual cues for group play. |
-| **Ease of Use** | Menu is straightforward and practical. | Ready for classroom deployment. |
+**Technology:** Python (Pygame).
 
 **Reflection:**  
-The final testing confirmed that the game effectively combines **learning, exercise, and fun** — supporting teachers’ curriculum goals while remaining enjoyable.
-
-🖼️ *[Insert screenshots or teacher testing photo]*
-
----
-
-### **Phase 5 – Final Implementation**
-
-**Core Features:**
-- Start menu, settings, and leaderboard.  
-- Camera-based motion detection.  
-- Scoring and end-of-game record saving.  
-- Nutrition tips screen with health facts.  
-- Clear navigation: home (🏠), leaderboard (L), exit (ESC).  
-
-**Technology:** Python + Pygame environment.
-
-**Reflection:**  
-Our design matured through two rounds of user testing — proving the value of **iterative prototyping** and **user-informed refinement**.
+Through **two major user testing phases** and iterative refinement, the design evolved from a wrong-direction web app into an **interactive classroom tool** that merges education with play.
 
 ---
 
@@ -193,19 +205,20 @@ Our design matured through two rounds of user testing — proving the value of *
 
 | Focus | Outcome |
 |--------|----------|
-| **User-Centred Design** | Each iteration guided by teacher feedback. |
-| **Motivation & Engagement** | Physical, social play sustained interest. |
-| **Educational Alignment** | Learning outcomes (healthy food recognition) reinforced through tips. |
-| **Inclusivity & Simplicity** | Accessible visuals, neutral tone, safe gameplay. |
+| **User-Centred Design** | Two user tests guided all iterations. |
+| **Motivation & Engagement** | Movement and social play sustain attention. |
+| **Educational Value** | Reinforces healthy eating knowledge. |
+| **Inclusivity** | Avoids stigma and fits diverse classroom contexts. |
+| **Teacher Feedback** | Confirmed practicality and adaptability. |
 
 ---
 
-## Outcome & Impact
+## Outcomes & Impact
 
-The final prototype demonstrates that **learning through movement** can improve classroom participation and health awareness.  
-**Healthy Food Game** bridges **education and play**, encouraging teamwork, movement, and wellbeing without stigma.
+Healthy Food Game successfully demonstrates that **movement-based learning** can enhance both motivation and understanding in health education.  
+The project highlights the importance of **human interaction, inclusivity, and playful design** in tackling real-world issues like obesity awareness.
 
-🖼️ *[Insert trade show poster image]*
+🖼️ *[Insert final trade show poster or promotional image]*
 
 ---
 
@@ -213,8 +226,8 @@ The final prototype demonstrates that **learning through movement** can improve 
 
 - [Exhibition Poster (Canva)](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
 - [Ethical Considerations Wiki Page](./Ethical-Considerations)  
+- [Healthy Food Game Webpage](https://your-website-link.com)  
 - [Design for Location Framework](http://designforlocation.org/)  
-- [Ethics for Designers](https://www.ethicsfordesigners.com/)  
 - Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design Framework.*
 
 ---
