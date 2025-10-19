@@ -71,7 +71,7 @@ We brainstormed ways to merge **learning, play, and movement**, ultimately arriv
 
 We produced early sketches and low-fidelity storyboards illustrating how movement could control the game:
 
- *[Insert early sketch or wireframe image here]*  
+🖼️ *[Insert early sketch or wireframe image here]*  
 *(Example: child silhouettes moving to catch food items on screen)*
 
 ---
@@ -105,7 +105,7 @@ We also refined the **UI flow**:
 4. **Educational Tips Page:** Brief advice on healthy habits  
 5. **Return to Menu or Exit**
 
-*[Insert final prototype screenshots – menu, gameplay, tips screen]*
+🖼️ *[Insert final prototype screenshots – menu, gameplay, tips screen]*
 
 ---
 
@@ -159,7 +159,7 @@ For further reflection, we referred to:
 - *Ethics for Designers* (www.ethicsfordesigners.com)  
 - *Ethical Disclaimer Canvas* (adapted for classroom context)
 
- *[Insert optional Ethics Canvas photo or annotated summary]*
+🖼️ *[Insert optional Ethics Canvas photo or annotated summary]*
 
 ---
 
