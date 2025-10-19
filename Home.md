@@ -3,7 +3,7 @@
 ### Poster
 https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83
 
-# 🥗 Healthy Food Game – Design Process Overview
+# Healthy Food Game – Design Process Overview
 
 This Wiki presents the full design process, ethical reflection, and evaluation behind our prototype **Healthy Food Game** — an interactive, movement-based classroom game that promotes healthy eating through play.
 
@@ -17,7 +17,7 @@ It illustrates **why the prototype is designed the way it is**, what makes it **
 
 ---
 
-## 🎯 Project Context
+## Project Context
 
 **Healthy Food Game** is an interactive classroom game designed to teach children about **healthy eating and physical activity** through **movement-based play**.  
 The project addresses the growing challenge of **childhood obesity** — not through lectures or data, but by turning **health education into an engaging, active experience**.
@@ -29,7 +29,7 @@ Our goal was to design a playful, collaborative, and educational experience that
 
 ---
 
-## 🧭 Design Process Overview
+## Design Process Overview
 
 We structured our work around an **iterative design process**, inspired by the **Design for Location** framework and human-centred design principles.  
 This section summarises how our concept evolved from early research to a refined, playable prototype.
@@ -71,7 +71,7 @@ We brainstormed ways to merge **learning, play, and movement**, ultimately arriv
 
 We produced early sketches and low-fidelity storyboards illustrating how movement could control the game:
 
-🖼️ *[Insert early sketch or wireframe image here]*  
+ *[Insert early sketch or wireframe image here]*  
 *(Example: child silhouettes moving to catch food items on screen)*
 
 ---
@@ -105,7 +105,7 @@ We also refined the **UI flow**:
 4. **Educational Tips Page:** Brief advice on healthy habits  
 5. **Return to Menu or Exit**
 
-🖼️ *[Insert final prototype screenshots – menu, gameplay, tips screen]*
+*[Insert final prototype screenshots – menu, gameplay, tips screen]*
 
 ---
 
@@ -123,7 +123,7 @@ Since our target audience (children) could not be directly tested due to ethical
 - Supported the inclusion of **educational content** post-gameplay.
 - Confirmed the concept’s potential for promoting **active learning**.
 
-🧠 *Evaluation Summary Table (optional)*
+*Evaluation Summary Table*
 
 | Evaluation Focus | Key Insight | Design Response |
 |------------------|-------------|-----------------|
@@ -133,7 +133,7 @@ Since our target audience (children) could not be directly tested due to ethical
 
 ---
 
-## 🧩 Prototype Features Summary
+## Prototype Features Summary
 
 - **Menu screen** – Start, Settings, Leaderboard  
 - **In-game mechanics** – Camera-controlled movement to catch foods  
@@ -143,7 +143,7 @@ Since our target audience (children) could not be directly tested due to ethical
 
 ---
 
-## 🧠 Ethical Considerations
+## Ethical Considerations
 
 We followed the **Ethics for Interaction Design Framework (Loke & Matthews, 2020)** and reflected on potential risks and responsibilities.
 
@@ -159,11 +159,11 @@ For further reflection, we referred to:
 - *Ethics for Designers* (www.ethicsfordesigners.com)  
 - *Ethical Disclaimer Canvas* (adapted for classroom context)
 
-🖼️ *[Insert optional Ethics Canvas photo or annotated summary]*
+ *[Insert optional Ethics Canvas photo or annotated summary]*
 
 ---
 
-## 🧪 Outcomes & Reflection
+## Outcomes & Reflection
 
 By the end of development, we had:
 - A **playable proof-of-concept prototype** suitable for exhibition and classroom demo.  
@@ -175,7 +175,7 @@ Healthy Food Game proves that **education can be active, inclusive, and enjoyabl
 
 ---
 
-## 📎 References & Links
+## References & Links
 
 - [Healthy Food Game Webpage](#)  
 - [Poster PDF](#)  
