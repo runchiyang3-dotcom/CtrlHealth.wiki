@@ -99,7 +99,7 @@ A **camera-tracked interactive game** where children physically move to catch fa
 
 ---
 
-### **Phase 3 – User Testing 1: Early Direction Validation**
+### **Phase 3 – User Testing 1: Early Direction Validation (Weeks 6-7)**
 
 **Purpose:**  
 Before building the full prototype, we needed to validate our **new direction** with potential users (teachers).
@@ -126,7 +126,7 @@ This early validation confirmed our pivot was on the right track — we now had 
 
 ---
 
-### **Phase 4 – Low-Fidelity Prototype**
+### **Phase 4 – Low-Fidelity Prototype (Weeks 8-9)**
 
 We developed a **basic proof of concept** using a webcam and simplified graphics to simulate catching food items.
 
@@ -146,7 +146,7 @@ While the mechanics worked, the experience felt **too individual** and **lacked 
 
 ---
 
-### **Phase 5 – Iteration & Concept Refinement**
+### **Phase 5 – Iteration & Concept Refinement (Weeks 10-11)**
 
 Following the low-fi test and first tutor review (second presentation), we refined the prototype into a **social classroom experience**.
 
@@ -165,7 +165,7 @@ We also refined educational content to ensure a **positive, non-judgmental messa
 
 ---
 
-### **Phase 6 – User Testing 2: Final Prototype Evaluation**
+### **Phase 6 – User Testing 2: Final Prototype Evaluation (Week 12)**
 
 **Participants:**  
 3 preschool teachers and 1 assistant educator.
