@@ -158,7 +158,7 @@ While the mechanics worked, the experience felt **too individual** and **lacked 
 
 ---
 
-### **Phase 5 – Iteration & Concept Refinement (Weeks 10-11)**
+### **Phase 5 – Iteration & Concept Refinement (Week 10)**
 
 Following the low-fi test and first tutor review (second presentation), we refined the prototype into a **social classroom experience**.
 
@@ -177,7 +177,7 @@ We also refined educational content to ensure a **positive, non-judgmental messa
 
 ---
 
-### **Phase 6 – User Testing 2: Final Prototype Evaluation (Week 12)**
+### **Phase 6 – User Testing 2: Final Prototype Evaluation (Week 11)**
 
 **Participants:**  
 5 preschool teachers and 1 assistant educator.
@@ -202,7 +202,7 @@ This second testing confirmed that **Healthy Food Game** is engaging, suitable f
 
 ---
 
-### **Phase 7 – Final Implementation**
+### **Phase 7 – Final Implementation (Week 12)**
 
 **Final Prototype Includes:**
 - Start Menu with settings and leaderboard.  
@@ -216,6 +216,11 @@ This second testing confirmed that **Healthy Food Game** is engaging, suitable f
 
 **Reflection:**  
 Through **two major user testing phases** and iterative refinement, the design evolved from a wrong-direction web app into an **interactive classroom tool** that merges education with play.
+
+**Evidence**
+- [Exhibition Poster (Canva)](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
+- [Exhibition Brochure](https://www.canva.com/design/DAG2Ydbs5JY/Hkqw7fQAUhVjWfaQ6RbnXQ/view?utm_content=DAG2Ydbs5JY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h792bae7300)
+- [Healthy Food Game Webpage](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/web/index.html)  
 
 ---
 
@@ -240,11 +245,7 @@ The project highlights the importance of **human interaction, inclusivity, and p
 ---
 
 ## References & Links
-
-- [Exhibition Poster (Canva)](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
-- [Exhibition Brochure](https://www.canva.com/design/DAG2Ydbs5JY/Hkqw7fQAUhVjWfaQ6RbnXQ/view?utm_content=DAG2Ydbs5JY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h792bae7300)
 - [Ethical Considerations Wiki Page](./Ethical-Considerations)  
-- [Healthy Food Game Webpage](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/web/index.html)  
 - [Design for Location Framework](http://designforlocation.org/)  
 - Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design Framework.*
 
