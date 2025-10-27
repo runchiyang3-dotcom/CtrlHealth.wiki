@@ -151,6 +151,7 @@ We developed a **basic proof of concept** using a webcam and simplified graphics
 - [Figma Demo](https://www.figma.com/proto/31yXjiqHkNmPVL7ESsCP8E/Game-UI---Lower-Decks-2D-Game--Community-?node-id=168-11&p=f&t=VgJZ5cgmFG53D8m4-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=168%3A11&show-proto-sidebar=1)
 
 - [UI Prototype](https://www.figma.com/design/31yXjiqHkNmPVL7ESsCP8E/Game-UI---Lower-Decks-2D-Game--Community-?node-id=0-1&p=f&t=VgJZ5cgmFG53D8m4-0)
+- [Stand up](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Stand.docx)
 ![Low-Fi prototype draws](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Low-fi.jpg)
 
 **Observation:**  
@@ -174,6 +175,7 @@ We also refined educational content to ensure a **positive, non-judgmental messa
 
 **Evidence:**
 - [Framework of Design](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/framework%20of%20design%20thinking.jpg)
+- [Stand up](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Stand.docx)
 
 ---
 
