@@ -100,7 +100,7 @@ After receiving feedback, we decided to focus on **embodied learning** — desig
 A **camera-tracked interactive game** where children physically move to catch falling healthy foods — blending **exercise and learning** in a playful classroom context.
 
 **Evidence:**
-- [Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)
+![Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)
 - [DECO Framework Activity - frame 7](https://miro.com/app/board/uXjVJN00wNY=/)
 - [DECO Slow,Tangible,Speculative Activity - frame 7](https://miro.com/app/board/uXjVJN0rUhw=/)
 
@@ -236,7 +236,6 @@ Through **two major user testing phases** and iterative refinement, the design e
 Healthy Food Game successfully demonstrates that **movement-based learning** can enhance both motivation and understanding in health education.  
 The project highlights the importance of **human interaction, inclusivity, and playful design** in tackling real-world issues like obesity awareness.
 
-🖼️ *[Insert final trade show poster or promotional image]*
 
 ---
 
