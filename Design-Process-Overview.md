@@ -77,7 +77,10 @@ It didn’t align with the course’s *interaction design* emphasis — there wa
 We recognised that we needed to **move away from a static web platform** and toward something that **encourages real-world interaction**.  
 This pivot became a defining moment for our project direction.
 
-🖼️ *[Insert screenshot of early website mock-up or research board]*
+**Evidence:**
+- [Group Miro](https://miro.com/welcomeonboard/NFFVMFdXYTdzV2NUL0lDdXZiRHM4OTFzak5ad0QxM2luMUEyUDVaakVRTlRUOWNrYm54UzJ0cU92ODU5OUVmYnIvdHdkMFpwV0puTVdsV0Ria2JsOTNpVXByN0lGcm82aWtOZVFpaGg5bGdtSENJNlJuaUN3Rlc1UkE5R29BUkhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=135567529496)
+- [Group Cloud](​https://uq-my.sharepoint.com/:f:/r/personal/s4870269_uq_edu_au/Documents/2025%20sem2/DECO3500%20Social%20and%20Mobile%20Computing/DECO3500%20Group%20Project-Ctrl+Health?csf=1&web=1&e=x0nIFI)
+
 
 ---
 
@@ -95,7 +98,7 @@ After receiving feedback, we decided to focus on **embodied learning** — desig
 A **camera-tracked interactive game** where children physically move to catch falling healthy foods — blending **exercise and learning** in a playful classroom context.
 
 **Evidence:**
-- [Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)D
+- [Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)
 - [DECO Framework Activity - frame 7](https://miro.com/app/board/uXjVJN00wNY=/)
 - [DECO Slow,Tangible,Speculative Activity - frame 7](https://miro.com/app/board/uXjVJN0rUhw=/)
 
