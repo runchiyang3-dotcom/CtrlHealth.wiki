@@ -189,10 +189,11 @@ Testing focused on **usability**, **motivation**, and **educational clarity**.
 **Findings:**
 | Theme | Feedback | Response |
 |--------|-----------|----------|
-| Engagement | Children will enjoy the physical play. | Kept camera-based controls and vibrant animations. |
-| Learning | Nutrition tips are clear and age-appropriate. | Expanded content set and icons. |
-| Teamwork | Group coordination is valuable but challenging. | Added countdown + collective visual cues. |
-| Interface | Menu and navigation are intuitive. | Minor text size adjustments. |
+| Engagement | Children were highly engaged and enjoyed the movement-based play. | Retained camera-based interactive controls and enhanced animation effects for a more vivid experience. |
+| Learning | Nutrition tips were clear, age-appropriate, and easy for children to understand. | Expanded the content set with more diverse icons and refined the healthy/unhealthy food indicators. |
+| Teamwork | Group coordination encouraged collaboration but was occasionally challenging for younger participants. | Introduced a pre-round countdown timer and collective on-screen visual cues to help synchronize group actions. |
+| Interface | Overall interface was intuitive; menu navigation was smooth. | Adjusted text sizes and visual contrasts to improve readability during classroom projection. |
+| Pacing & Clarity | Teachers recommended a short demonstration and consistent pacing between rounds. | Added a teaching script with verbal cues (“Look up → Walk slowly → 3-2-1 Drop → Freeze”) and a 4-second preview timer adjustable between 3–5 seconds. |
 
 **Reflection:**  
 This second testing confirmed that **Healthy Food Game** is engaging, suitable for classrooms, and aligns with teachers’ learning goals.
