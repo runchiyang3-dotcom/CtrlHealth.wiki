@@ -81,7 +81,7 @@ This pivot became a defining moment for our project direction.
 
 ---
 
-### **Phase 2 – Pivot to Physical Interaction (Weeks 4–5)**
+### **Phase 2 – Pivot to Physical Interaction (Weeks 4–6)**
 
 **Redefining the Concept:**  
 After receiving feedback, we decided to focus on **embodied learning** — designing a **movement-based game** that teaches health through physical activity.
@@ -95,11 +95,13 @@ After receiving feedback, we decided to focus on **embodied learning** — desig
 A **camera-tracked interactive game** where children physically move to catch falling healthy foods — blending **exercise and learning** in a playful classroom context.
 
 **Evidence:**
-- [Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)
+- [Story Board.jpg](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/62f0960629218e6268ad9bbd3cbd5d8a9a385d14/Story%20Board.jpg)D
+- [DECO Framework Activity - frame 7](https://miro.com/app/board/uXjVJN00wNY=/)
+- [DECO Slow,Tangible,Speculative Activity - frame 7](https://miro.com/app/board/uXjVJN0rUhw=/)
 
 ---
 
-### **Phase 3 – User Testing 1: Early Direction Validation (Weeks 6-7)**
+### **Phase 3 – User Testing 1: Early Direction Validation (Week 7)**
 
 **Purpose:**  
 Before building the full prototype, we needed to validate our **new direction** with potential users (teachers).
