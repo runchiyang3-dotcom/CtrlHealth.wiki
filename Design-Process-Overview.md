@@ -79,7 +79,7 @@ This pivot became a defining moment for our project direction.
 
 **Evidence:**
 - [Group Miro](https://miro.com/welcomeonboard/NFFVMFdXYTdzV2NUL0lDdXZiRHM4OTFzak5ad0QxM2luMUEyUDVaakVRTlRUOWNrYm54UzJ0cU92ODU5OUVmYnIvdHdkMFpwV0puTVdsV0Ria2JsOTNpVXByN0lGcm82aWtOZVFpaGg5bGdtSENJNlJuaUN3Rlc1UkE5R29BUkhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=135567529496)
-- [Group Cloud](​https://uq-my.sharepoint.com/:f:/r/personal/s4870269_uq_edu_au/Documents/2025%20sem2/DECO3500%20Social%20and%20Mobile%20Computing/DECO3500%20Group%20Project-Ctrl+Health?csf=1&web=1&e=x0nIFI)
+- [Group Cloud](https://uq-my.sharepoint.com/:f:/r/personal/s4870269_uq_edu_au/Documents/2025%20sem2/DECO3500%20Social%20and%20Mobile%20Computing/DECO3500%20Group%20Project-Ctrl+Health?csf=1&web=1&e=x0nIFI)
 
 
 ---
