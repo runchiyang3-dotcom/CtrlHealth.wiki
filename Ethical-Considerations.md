@@ -29,7 +29,6 @@ This section outlines our ethical reflection based on the *Ethics for Interactio
 | **Trust** | Clear, age-appropriate interface and transparent function of the camera. |
 | **Responsibility** | Team avoided exploitative gamification; focus on wellbeing, not competition. |
 
-🖼️ *[Optional: Insert Ethical Disclaimer Canvas image or diagram]*
 
 ---
 
