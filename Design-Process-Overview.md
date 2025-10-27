@@ -218,6 +218,7 @@ This second testing confirmed that **Healthy Food Game** is engaging, suitable f
 Through **two major user testing phases** and iterative refinement, the design evolved from a wrong-direction web app into an **interactive classroom tool** that merges education with play.
 
 **Evidence**
+![Final Prototype](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Game%20Screenshot.png)
 - [Exhibition Poster (Canva)](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
 - [Exhibition Brochure](https://www.canva.com/design/DAG2Ydbs5JY/Hkqw7fQAUhVjWfaQ6RbnXQ/view?utm_content=DAG2Ydbs5JY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h792bae7300)
 - [Healthy Food Game Webpage](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/web/index.html)  
