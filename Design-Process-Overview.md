@@ -80,7 +80,8 @@ This pivot became a defining moment for our project direction.
 **Evidence:**
 - [Group Miro](https://miro.com/welcomeonboard/NFFVMFdXYTdzV2NUL0lDdXZiRHM4OTFzak5ad0QxM2luMUEyUDVaakVRTlRUOWNrYm54UzJ0cU92ODU5OUVmYnIvdHdkMFpwV0puTVdsV0Ria2JsOTNpVXByN0lGcm82aWtOZVFpaGg5bGdtSENJNlJuaUN3Rlc1UkE5R29BUkhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=135567529496)
 - [Group Cloud](https://uq-my.sharepoint.com/:f:/r/personal/s4870269_uq_edu_au/Documents/2025%20sem2/DECO3500%20Social%20and%20Mobile%20Computing/DECO3500%20Group%20Project-Ctrl+Health?csf=1&web=1&e=x0nIFI)
-- ![DECO Miro For Initial Group Concept](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Screenshot%20(143).png)
+![Group Cloud Img](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Screenshot%20(142).png)
+![DECO Miro For Initial Group Concept](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Screenshot%20(143).png)
 
 
 ---
@@ -111,7 +112,7 @@ A **camera-tracked interactive game** where children physically move to catch fa
 Before building the full prototype, we needed to validate our **new direction** with potential users (teachers).
 
 **Participants:**  
-5 early-childhood teachers.
+4 early-childhood teachers.
 
 **Method:**  
 Survey and short discussion about:
@@ -130,6 +131,10 @@ Survey and short discussion about:
 **Reflection:**  
 This early validation confirmed our pivot was on the right track — we now had a **clear user-backed direction**.
 
+**Evidence**
+- [questionares](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Questionnaires%20analysis.docx
+)
+
 ---
 
 ### **Phase 4 – Low-Fidelity Prototype (Weeks 8-9)**
@@ -146,6 +151,7 @@ We developed a **basic proof of concept** using a webcam and simplified graphics
 - [Figma Demo](https://www.figma.com/proto/31yXjiqHkNmPVL7ESsCP8E/Game-UI---Lower-Decks-2D-Game--Community-?node-id=168-11&p=f&t=VgJZ5cgmFG53D8m4-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=168%3A11&show-proto-sidebar=1)
 
 - [UI Prototype](https://www.figma.com/design/31yXjiqHkNmPVL7ESsCP8E/Game-UI---Lower-Decks-2D-Game--Community-?node-id=0-1&p=f&t=VgJZ5cgmFG53D8m4-0)
+![Low-Fi prototype draws](https://github.com/runchiyang3-dotcom/CtrlHealth/blob/main/docs/Low-fi.jpg)
 
 **Observation:**  
 While the mechanics worked, the experience felt **too individual** and **lacked collaborative learning**.
@@ -174,7 +180,7 @@ We also refined educational content to ensure a **positive, non-judgmental messa
 ### **Phase 6 – User Testing 2: Final Prototype Evaluation (Week 12)**
 
 **Participants:**  
-3 preschool teachers and 1 assistant educator.
+5 preschool teachers and 1 assistant educator.
 
 **Method:**  
 Observation during playtest + interview feedback.  
@@ -191,7 +197,8 @@ Testing focused on **usability**, **motivation**, and **educational clarity**.
 **Reflection:**  
 This second testing confirmed that **Healthy Food Game** is engaging, suitable for classrooms, and aligns with teachers’ learning goals.
 
-🖼️ *[Insert photo or annotated screenshot of testing]*
+**Evidence**
+- [User Testing Result](url)
 
 ---
 
@@ -236,6 +243,7 @@ The project highlights the importance of **human interaction, inclusivity, and p
 ## References & Links
 
 - [Exhibition Poster (Canva)](https://www.canva.com/design/DAG2PU7ki98/ndU87O2Kt77RrvE8lyQn2A/view?utm_content=DAG2PU7ki98&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b8bdf4a83)  
+- [Exhibition Brochure](https://www.canva.com/design/DAG2Ydbs5JY/Hkqw7fQAUhVjWfaQ6RbnXQ/view?utm_content=DAG2Ydbs5JY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h792bae7300)
 - [Ethical Considerations Wiki Page](./Ethical-Considerations)  
 - [Healthy Food Game Webpage](https://your-website-link.com)  
 - [Design for Location Framework](http://designforlocation.org/)  
